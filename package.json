@@ -1,0 +1,13 @@
+{
+  "name": "nexora-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node project_sensial_ai/server.js",
+    "dev": "node --watch project_sensial_ai/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

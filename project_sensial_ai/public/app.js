@@ -1,6 +1,6 @@
 let state;
 let offlineMode = false;
-const API_ROOT = location.protocol === 'file:' || location.port !== '3000' ? 'http://localhost:3000' : '';
+const API_ROOT = location.protocol === 'file:' ? 'http://localhost:3000' : '';
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
 const fallbackSeed = {projects:[{id:'p1',name:'Nexora Launch',owner:'Siddhinath',dueDate:'2026-09-18',progress:62,budget:'$48,000',status:'At risk'},{id:'p2',name:'Atlas Mobile',owner:'Ravi Kumar',dueDate:'2026-10-06',progress:78,budget:'$31,500',status:'On track'}],tasks:[{id:'t1',projectId:'p1',title:'Authentication API',assignee:'Rahul S.',dueDate:'2026-08-29',status:'Blocked',priority:'High',dependency:'Security review'},{id:'t2',projectId:'p1',title:'Checkout integration',assignee:'Priya N.',dueDate:'2026-09-02',status:'In progress',priority:'High',dependency:'Authentication API'},{id:'t3',projectId:'p2',title:'Offline sync',assignee:'Rahul S.',dueDate:'2026-09-13',status:'Todo',priority:'Medium',dependency:''}]};
